@@ -1,0 +1,151 @@
+html {
+  scroll-behavior: smooth;
+}
+h1,
+footer p {
+  color: #c5a880;
+}
+h1,
+h2 {
+  text-align: center;
+}
+h2 {
+  color: #e3ccaa;
+  border-bottom: 1px solid rgba(164, 130, 83, 0.35);
+  padding-bottom: 0.35rem;
+  justify-content: center;
+}
+body {
+  background-color: #380914;
+  background-image:
+    radial-gradient(
+      circle at 50% 15%,
+      rgba(164, 130, 83, 0.08) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at center,
+      transparent 45%,
+      rgba(12, 1, 5, 0.78) 100%
+    );
+  background-attachment: fixed;
+  color: #f9f6f7;
+}
+article {
+  background-color: rgb(38, 3, 3);
+}
+article.tarjeta{
+  border: 1px solid rgba(164, 130, 83, 0.25);
+  border-radius: 6px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+article.tarjeta img{
+  border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+/*botones*/
+button,
+.button {
+  background-color: transparent;
+  color: #c5a880;
+  border: 1.5px solid #a48253;
+  padding: 0.6rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  text-transform: none;
+}
+button:hover,
+.button:hover {
+  background-color: rgba(164, 130, 83, 0.12);
+  color: black;
+  border-color: #c5a880;
+  box-shadow: 0 0 8px rgba(197, 168, 128, 0.2);
+}
+/*navegador*/
+header nav a,
+nav ul li a {
+  background-color: transparent;
+  color: #c5a880;
+  border: 1.5px solid #a48253;
+  padding: 0.45rem 1rem;
+  border-radius: 4px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+header nav a:hover,
+nav ul li a:hover {
+  background-color: rgba(164, 130, 83, 0.12);
+  color: #e3ccaa;
+  border-color: #c5a880;
+  box-shadow: 0 0 8px rgba(197, 168, 128, 0.2);
+}
+/*integrantes*/
+details {
+  background-color: #2b0710;
+  border: 1.5px solid #a48253;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+}
+details summary {
+  background-color: transparent;
+  color: #c5a880;
+  border-color: #a48253;
+  cursor: pointer;
+  list-style: revert;
+  transition: color 0.3s ease;
+}
+details summary:hover {
+  color: #e3ccaa;
+  border-color: #c5a880;
+}
+
+.padding {
+  padding: 1rem;
+}
+div.centrado {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img.centrado {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+/*ficha aleksi*/
+.ficha-personaje {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.datos-personaje {
+  flex: 1;
+}
+.img-personaje {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+/*flecha subir*/
+.flecha-derecha {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: 0;
+}
+@media (max-width: 650px) {
+  .ficha-personaje {
+    flex-direction: column;
+    text-align: left;
+  }
+  .img-personaje {
+    width: 160px;
+  }
+}
